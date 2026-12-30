@@ -1,0 +1,10 @@
+# Object files
+*.o
+
+# Executable files
+a.out
+gnl
+*.exe
+
+# IDE settings
+.vscode/
